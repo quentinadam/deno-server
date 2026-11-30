@@ -6,9 +6,9 @@
     "jsr:@quentinadam/ensure@~0.1.6": "0.1.6",
     "jsr:@quentinadam/hash@~0.1.16": "0.1.16",
     "jsr:@quentinadam/uint8array-extension@~0.1.19": "0.1.19",
-    "npm:preact-render-to-string@^6.6.7": "6.6.7_preact@10.29.1",
-    "npm:preact-root-fragment@~0.3.1": "0.3.1_preact@10.29.1",
-    "npm:preact@^10.29.1": "10.29.1",
+    "npm:preact-render-to-string@^6.8.3": "6.8.3_preact@10.29.8",
+    "npm:preact-root-fragment@~0.3.1": "0.3.1_preact@10.29.8__preact-render-to-string@6.8.3_preact-render-to-string@6.8.3__preact@10.29.8",
+    "npm:preact@^10.29.8": "10.29.8_preact-render-to-string@6.8.3",
     "npm:typescript@^7.0.2": "7.0.2"
   },
   "jsr": {
@@ -140,20 +140,26 @@
       "os": ["win32"],
       "cpu": ["x64"]
     },
-    "preact-render-to-string@6.6.7_preact@10.29.1": {
-      "integrity": "sha512-3XdbsX3+vn9dQW+jJI/FsI9rlkgl6dbeUpqLsChak6jp3j3auFqBCkno7VChbMFs5Q8ylBj6DrUkKRwtVN3nvw==",
+    "preact-render-to-string@6.8.3_preact@10.29.8": {
+      "integrity": "sha512-yg04edGH7f5yfBUV4uyL2brzPB3e26AimLO5WNfUtwoCv8LBJ7Z+dElG8P5v+o8UqMUM6kZhnn4I/HEXNyP0ZQ==",
       "dependencies": [
         "preact"
       ]
     },
-    "preact-root-fragment@0.3.1_preact@10.29.1": {
+    "preact-root-fragment@0.3.1_preact@10.29.8__preact-render-to-string@6.8.3_preact-render-to-string@6.8.3__preact@10.29.8": {
       "integrity": "sha512-Kva0DYwT5U4D54NSp7WzuyWMtIAlqDyZlM+LWKm7z4bO47K8+tOUPn1Ord2qfyETw0Erq109IF7O3ZzUv0kx6A==",
       "dependencies": [
         "preact"
       ]
     },
-    "preact@10.29.1": {
-      "integrity": "sha512-gQCLc/vWroE8lIpleXtdJhTFDogTdZG9AjMUpVkDf2iTCNwYNWA+u16dL41TqUDJO4gm2IgrcMv3uTpjd4Pwmg=="
+    "preact@10.29.8_preact-render-to-string@6.8.3": {
+      "integrity": "sha512-ej2aVZ+vZ8WO7tvlQWRM9N63A0KzF9q4mWJfDUHgYaIofWY9hu74QdnQrjoPMmZi2/nZ5gN0bJCQF49xQqx09Q==",
+      "dependencies": [
+        "preact-render-to-string"
+      ],
+      "optionalPeers": [
+        "preact-render-to-string"
+      ]
     },
     "typescript@7.0.2": {
       "integrity": "sha512-8FYau96o3NKOhbjKi/qNvG/W5jhzxkbdm5sj9AbZ/5T5sWqn3hJgLfGx27sRKZWTvyzCP8dLRBTf5tBTSRVUNA==",
@@ -187,9 +193,9 @@
       "jsr:@quentinadam/assert@~0.1.18",
       "jsr:@quentinadam/ensure@~0.1.6",
       "jsr:@quentinadam/hash@~0.1.16",
-      "npm:preact-render-to-string@^6.6.7",
+      "npm:preact-render-to-string@^6.8.3",
       "npm:preact-root-fragment@~0.3.1",
-      "npm:preact@^10.29.1",
+      "npm:preact@^10.29.8",
       "npm:typescript@^7.0.2"
     ]
   }
