@@ -1,6 +1,6 @@
 {
   "name": "@quentinadam/server",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "A web server framework inspired by Deno Fresh",
   "license": "MIT",
   "author": "Quentin Adam",
